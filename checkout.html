@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StyleHub | Checkout</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<div class="logo">
+
+<h2>Style<span>Hub</span></h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="cart.html">Cart</a></li>
+
+<li><a href="#" class="active">Checkout</a></li>
+
+</ul>
+
+<div class="icons">
+
+<a href="wishlist.html" class="icon-link">
+    <i class="fa-solid fa-heart"></i>
+</a>
+
+<a href="cart.html" class="icon-link">
+    <i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+<a href="login.html" class="login-btn">Login</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="checkout-page">
+
+<h1 class="section-title">Secure Checkout</h1>
+
+<div class="checkout-container">
+
+<div class="checkout-form">
+
+<h2>Shipping Address</h2>
+
+<form>
+
+<div class="input-group">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+</div>
+
+<div class="input-group">
+
+<input type="text" placeholder="Mobile Number" required>
+
+<input type="text" placeholder="City" required>
+
+</div>
+
+<div class="input-group">
+
+<input type="text" placeholder="State" required>
+
+<input type="text" placeholder="Postal Code" required>
+
+</div>
+
+<textarea placeholder="Complete Address" rows="5"></textarea>
+
+<h2>Payment Method</h2>
+
+<div class="payment-method">
+
+<label>
+
+<input type="radio" name="pay" checked>
+
+Credit / Debit Card
+
+</label>
+
+<label>
+
+<input type="radio" name="pay">
+
+UPI Payment
+
+</label>
+
+<label>
+
+<input type="radio" name="pay">
+
+Cash On Delivery
+
+</label>
+
+</div>
+</form>
+
+</div>
+
+<!-- ================= ORDER SUMMARY ================= -->
+
+<div class="checkout-summary">
+
+    <h2>Order Summary</h2>
+
+    <div class="summary-item">
+        <span>Premium T-Shirt</span>
+        <span>£39.00</span>
+    </div>
+
+    <div class="summary-item">
+        <span>Luxury Jacket</span>
+        <span>£79.00</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-item">
+        <span>Subtotal</span>
+        <span>£118.00</span>
+    </div>
+
+    <div class="summary-item">
+        <span>Shipping</span>
+        <span>FREE</span>
+    </div>
+
+    <div class="summary-item">
+        <span>Tax</span>
+        <span>£10.00</span>
+    </div>
+
+    <hr>
+
+    <div class="summary-item total">
+        <span>Total</span>
+        <span>£128.00</span>
+    </div>
+
+    <button id="placeOrder" class="checkout-btn">
+
+        Place Order
+
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+    <h2>StyleHub</h2>
+
+    <p>Premium Fashion Store © 2026 | All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/checkout.js"></script>
+
+</body>
+
+</html>

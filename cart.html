@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>StyleHub | Shopping Cart</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<div class="logo">
+<h2>Style<span>Hub</span></h2>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="#" class="active">Cart</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="icons">
+
+<a href="wishlist.html">
+    <i class="fa-regular fa-heart"></i>
+</a>
+
+<a href="cart.html">
+    <i class="fa-solid fa-cart-shopping"></i>
+</a>
+
+<a href="login.html" class="login-btn">Login</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<section class="cart-page">
+
+<h1 class="section-title">Shopping Cart</h1>
+
+<table class="cart-table">
+
+<thead>
+
+<tr>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Quantity</th>
+
+<th>Total</th>
+
+<th>Remove</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>
+
+<div class="cart-product">
+
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300">
+
+<div>
+
+<h3>Premium T-Shirt</h3>
+
+<p>Black | XL</p>
+
+</div>
+
+</div>
+
+</td>
+
+<td>£39</td>
+
+<td>
+
+<div class="qty">
+
+<button>-</button>
+
+<input type="text" value="1">
+
+<button>+</button>
+
+</div>
+
+</td>
+
+<td>£39</td>
+
+<td>
+
+<button class="remove-btn">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+<div class="cart-product">
+
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=300">
+
+<div>
+
+<h3>Luxury Jacket</h3>
+
+<p>Blue | L</p>
+
+</div>
+
+</div>
+
+</td>
+
+<td>£79</td>
+
+<td>
+
+<div class="qty">
+
+<button>-</button>
+
+<input type="text" value="1">
+
+<button>+</button>
+
+</div>
+
+</td>
+
+<td>£79</td>
+
+<td>
+
+<button class="remove-btn">
+
+<i class="fa-solid fa-trash"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+<!-- ================= CART SUMMARY ================= -->
+
+<div class="cart-bottom">
+
+    <div class="coupon">
+
+        <h2>Apply Coupon</h2>
+
+        <div class="coupon-box">
+
+            <input type="text" placeholder="Enter Coupon Code">
+
+            <button>Apply</button>
+
+        </div>
+
+    </div>
+
+    <div class="order-summary">
+
+        <h2>Order Summary</h2>
+
+        <div class="summary-row">
+            <span>Subtotal</span>
+            <span>£118</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span>FREE</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Tax</span>
+            <span>£10</span>
+        </div>
+
+        <hr>
+
+        <div class="summary-row total">
+
+            <span>Total</span>
+
+            <span>£128</span>
+
+        </div>
+
+        <a href="checkout.html">
+
+            <button class="checkout-btn">
+
+                Proceed To Checkout
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+
+    <h2>StyleHub</h2>
+
+    <p>Premium Fashion Store © 2026 | All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/cart.js"></script>
+
+</body>
+
+</html>
